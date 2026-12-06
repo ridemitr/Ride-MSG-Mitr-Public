@@ -3,25 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Ride MSG Mitr</title>
+  <title>Ride MSG Mitr — Download Latest APK</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1e293b; }
-    h1, h2 { color: #000080; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0F224A; color: #fff; text-align: center; padding: 40px 20px; margin: 0; }
+    .card { max-width: 440px; margin: 0 auto; background: rgba(255,255,255,0.08); border-radius: 20px; padding: 28px 20px; }
+    h1 { margin: 0 0 8px; font-size: 26px; }
+    .code { background: #fff; color: #0F224A; font-weight: 700; padding: 10px 16px; border-radius: 10px; display: inline-block; margin: 12px 0; letter-spacing: 1px; }
+    .btn { display: block; background: #FF9933; color: #000; font-weight: 700; text-decoration: none; padding: 14px 20px; border-radius: 50px; margin: 16px 0; }
+    .btn-green { background: #138808; color: #fff; }
+    a.link { color: #93c5fd; font-size: 13px; }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy — Ride MSG Mitr (SMS &amp; Call Organizer)</h1>
-  <p><strong>Effective Date:</strong> December 6, 2026<br/>
-     <strong>Contact:</strong> <a href="mailto:ridemitr@gmail.com">ridemitr@gmail.com</a><br/>
-     <strong>Package Name:</strong> <code>com.smscallorganizer.app</code></p>
-
-  <h2>1. On-Device Processing</h2>
-  <p>SMS, MMS, and Call Logs are processed <strong>100% on-device</strong> for categorization (Personal, Transactions, Promotions), OTP detection, bill reminders, and spam call screening. Raw SMS content is never uploaded to our servers.</p>
-
-  <h2>2. Account &amp; Cloud Sync</h2>
-  <p>When you sign in with Google, we store your <code>uid</code>, <code>email</code>, <code>displayName</code>, <code>photoUrl</code>, <code>lastActive</code>, <code>trialEndsAt</code>, and <code>subscriptionTier</code> in Cloud Firestore. Encrypted backups are stored in your own Google Drive.</p>
-
-  <h2>3. Your Rights (DPDP Act 2023 &amp; GDPR)</h2>
-  <p>You can delete your account and cloud profile anytime from <strong>Profile &amp; Settings &rarr; Delete Account &amp; Cloud Data</strong>, or by emailing <a href="mailto:ridemitr@gmail.com">ridemitr@gmail.com</a>.</p>
+  <div class="card">
+    <h1>Ride MSG Mitr</h1>
+    <p>Smart SMS &amp; Call Organizer — 100% On-Device AI</p>
+    <div id="refBox" style="display:none;">
+      <p>Your Referral Code (+7 Pro Days):</p>
+      <div class="code" id="refCode"></div>
+    </div>
+    <a class="btn" href="Ride-MSG-Mitr-latest.apk" download>Download Latest APK</a>
+    <a class="btn btn-green" href="privacy-policy.html">Privacy Policy</a>
+  </div>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get('code');
+    if (code) {
+      document.getElementById('refBox').style.display = 'block';
+      document.getElementById('refCode').textContent = code;
+    }
+  </script>
 </body>
 </html>
